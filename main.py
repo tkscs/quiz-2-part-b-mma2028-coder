@@ -1,4 +1,8 @@
-while True:
+
+game_running = True
+
+
+while game_running:
 
     command = input("which direction would you like to go?(north, east, )")
     
@@ -11,7 +15,9 @@ while True:
                     break
             elif command == "swim":
                     print("Game is over, you lose")
+                    game_running = False
                     break 
+                    
             
                  
         
